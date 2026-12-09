@@ -3756,7 +3756,7 @@
                 </div>
             </div>
             <a class="btn" data-bs-toggle="modal" href="#Kuahles" role="button">
-                <img src="../img/grupoetnicos/Kuahles.jpg" alt="Kuahles" width="310" height="220">
+                <img src="../img/grupoetnicos/kuahles.jpg" alt="Kuahles" width="310" height="220">
             </a>
             <div>
                 <h3 class="text-center fs-5 mt-4 px-4 pb-1 text-uppercase">Kuahles</h3>
@@ -4110,7 +4110,7 @@
                 </div>
             </div>
             <a class="btn" data-bs-toggle="modal" href="#Mames" role="button">
-                <img src="../img/grupoetnicos/mames.jpeg" alt="Mames" width="310" height="220">
+                <img src="../img/grupoetnicos/Mames.jpeg" alt="Mames" width="310" height="220">
             </a>
             <div>
                 <h3 class="text-center fs-5 mt-4 px-4 pb-1 text-uppercase">Mames</h3>
